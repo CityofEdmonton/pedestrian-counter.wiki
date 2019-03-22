@@ -1,5 +1,3 @@
-# Hardware
-
 To build your own pedestrian counter the following items are required:
 
 * [Raspberry Pi 3 B+](https://www.raspberrypi.org/products/raspberry-pi-3-model-b/)
